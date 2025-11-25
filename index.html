@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kết Nối Nông Dân - Website Kết Nối Thị Trường</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Kết Nối Nông Dân Với Thị Trường Tiêu Thụ</h1>
+  </header>
+
+  <nav>
+    <a onclick="showSection('trang-chu')">Trang chủ</a>
+    <a onclick="showSection('thi-truong')">Thị trường</a>
+    <a onclick="showSection('ho-so')">Hồ sơ</a>
+  </nav>
+
+  <main>
+    <!--  TRANG CHỦ -->
+    <section id="trang-chu" class="active">
+      <h2> Trang chủ</h2>
+
+      <h3>Tìm kiếm thị trường</h3>
+      <form>
+        <label>Loại nông sản:</label>
+        <input type="text" placeholder="Ví dụ: Xoài, Lúa"><br><br>
+        <label>Khu vực tiêu thụ:</label>
+        <input type="text" placeholder="Ví dụ: Hà Nội, TP.HCM"><br><br>
+        <label>Giá mong muốn:</label>
+        <input type="number" placeholder="Giá (VNĐ/kg)"><br><br>
+        <button type="button">Tìm thị trường</button>
+        <div style="border: 1px solid #ddd; width: 250px; padding: 15px; text-align: center; border-radius: 10px;">
+  <!-- <img src="/image/tải xuống.jpg" alt="xoài cát tiền giang" width="200">
+  <h3>xoài cát tiền giang</h3>
+  <p>Giá: <b>25.000₫</b></p>
+  <button
+    onclick="window.location.href='https://example.com/san-pham/xoai-cat-tien-giang';"
+    style="
+        background-color: #ff6600;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    " -->
+  <!-- >
+    🛒 Mua ngay -->
+  </button>
+</div>
+        
+      </form>
+
+      <hr>
+
+      <h3>Đăng sản phẩm</h3>
+      <form>
+        <label>Tên sản phẩm:</label>
+        <input type="text"><br><br>
+        <label>Giá bán:</label>
+        <input type="number"><br><br>
+        <label>Số lượng:</label>
+        <input type="number"><br><br>
+        <label>Hình ảnh sản phẩm:</label>
+        <input type="file"><br><br>
+        <label>Mô tả ngắn:</label><br>
+        <textarea rows="3" cols="40"></textarea><br><br>
+        <button type="button">Đăng bán ngay</button>
+      </form>
+
+      <hr>
+
+      <h3>Thông báo giá nông sản</h3>
+      <table>
+        <tr>
+          <th>Loại nông sản</th>
+          <th>Giá trung bình (VNĐ/kg)</th>
+          <th>Khu vực</th>
+          <th>Ngày cập nhật</th>
+        </tr>
+        <tr>
+          <td>Lúa gạo</td>
+          <td>8.200</td>
+          <td>Long An</td>
+          <td>17/10/2025</td>
+        </tr>
+        <tr>
+          <td>Xoài cát</td>
+          <td>25.000</td>
+          <td>Tiền Giang</td>
+          <td>17/10/2025</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- 🛒 THỊ TRƯỜNG -->
+    <section id="thi-truong">
+      <h2>🛒 Thị trường</h2>
+
+      <h3>Danh sách người mua</h3>
+      <table>
+        <tr>
+          <th>Tên người mua</th>
+          <th>Sản phẩm cần mua</th>
+          <th>Giá chào mua</th>
+          <th>Khu vực</th>
+          <th>Liên hệ</th>
+        </tr>
+        <tr>
+          <td>Công ty FreshFruit</td>
+          <td>Xoài cát Chu</td>
+          <td>26.000</td>
+          <td>TP.HCM</td>
+          <td><button>0987654321</button></td>
+          
+        </tr>
+        <tr>
+          <td>Chợ đầu mối Thủ Đức</td>
+          <td>Cà chua</td>
+          <td>12.000</td>
+          <td>TP.HCM</td>
+          <td><button>0987654321</button></td>
+        </tr>
+      </table>
+
+      <hr>
+
+      <h3>Giá thị trường hiện tại</h3>
+      <table>
+        <tr>
+          <th>Sản phẩm</th>
+          <th>Giá trung bình</th>
+          <th>Khu vực</th>
+        </tr>
+        <tr>
+          <td>Lúa gạo</td>
+          <td>8.300</td>
+          <td>Đồng Tháp</td>
+        </tr>
+        <tr>
+          <td>Thanh long</td>
+          <td>22.000</td>
+          <td>Bình Thuận</td>
+        </tr>
+      </table>
+
+      <hr>
+
+      <h3>Hợp đồng giao dịch</h3>
+      <table>
+        <tr>
+          <th>Mã hợp đồng</th>
+          <th>Sản phẩm</th>
+          <th>Người mua</th>
+          <th>Số lượng</th>
+          <th>Trạng thái</th>
+        </tr>
+        <tr>
+          <td>HD00123</td>
+          <td>Xoài cát Chu</td>
+          <td>Cty FreshFruit</td>
+          <td>1 tấn</td>
+          <td>Đang giao dịch</td>
+        </tr>
+      </table>
+    </section>
+
+    <!--  HỒ SƠ -->
+    <section id="ho-so">
+      <h2> Hồ sơ nông dân</h2>
+
+      <h3>Thông tin cá nhân</h3>
+      <p><strong>Tên:</strong> Nguyễn Văn A</p>
+      <p><strong>Địa chỉ:</strong> Tiền Giang</p>
+      <p><strong>Loại nông sản chính:</strong> Xoài cát Chu</p>
+      <button>Chỉnh sửa thông tin</button>
+
+      <hr>
+
+      <h3>Quản lý sản phẩm</h3>
+      <table>
+        <tr>
+          <th>Tên sản phẩm</th>
+          <th>Giá</th>
+          <th>Trạng thái</th>
+          <th>Số lượng</th>
+          <th>Hành động</th>
+        </tr>
+        <tr>
+          <td>Xoài cát Chu</td>
+          <td>25.000</td>
+          <td>Đang bán</td>
+          <td>200 kg</td>
+          <td><button>Sửa</button> <button>Xóa</button></td>
+        </tr>
+      </table>
+
+      <hr>
+
+      <h3>Lịch sử giao dịch</h3>
+      <table>
+        <tr>
+          <th>Mã giao dịch</th>
+          <th>Người mua</th>
+          <th>Sản phẩm</th>
+          <th>Giá</th>
+          <th>Trạng thái</th>
+        </tr>
+        <tr>
+          <td>GD0021</td>
+          <td>Cty FreshFruit</td>
+          <td>Xoài</td>
+          <td>25.000</td>
+          <td>Hoàn tất</td>
+        </tr>
+      </table>
+
+      <hr>
+
+      <h3>Đánh giá từ người mua</h3>
+      <p><strong>FreshFruit:</strong> Hàng chất lượng, giao đúng hẹn ⭐⭐⭐⭐☆</p>
+      <p><strong>Chợ đầu mối Thủ Đức:</strong> Bao bì cần chắc hơn ⭐⭐⭐☆☆</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Kết Nối Nông Dân Việt</p>
+  </footer>
+  
+  <!-- chân trang -->
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('section');
+      // hiệu ứng khichọn tất cả
+      sections.forEach(sec => sec.classList.remove('active'));
+      // hiệu ứng khi xóa 1 sản phẩm
+      document.getElementById(id).classList.add('active');
+      // hiệu ứng khi thêm 1 sản phẩm
+    }
+  </script>
+</body>
+</html
